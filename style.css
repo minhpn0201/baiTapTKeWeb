@@ -1,0 +1,171 @@
+/* Cấu hình chung */
+body {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 700px;
+    background-color: #252526;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Header & Progress */
+h1 { color: #61dafb; margin-top: 0; font-size: 24px; }
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background-color: #333;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    height: 100%;
+    background-color: #61dafb;
+    transition: width 0.5s ease;
+}
+
+/* Đề bài & Từ khóa */
+.instruction-box {
+    background-color: #333;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 5px solid #61dafb;
+}
+
+#level-desc { margin: 0 0 10px 0; line-height: 1.5; }
+
+.keywords-box {
+    margin: 0;
+    font-size: 0.9em;
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.keyword-tag {
+    background-color: #444;
+    color: #f1c40f;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    margin-left: 5px;
+}
+
+/* Khu vực hiển thị (Preview) */
+.preview-area {
+    background-color: #fff; /* Nền trắng để dễ nhìn nội dung */
+    color: #000;
+    border: 5px solid #444;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative; /* Quan trọng cho pseudo elements */
+}
+
+/* --- Các Class dùng cho Bài Tập --- */
+
+/* Bài 1: Box chứa text dài */
+.overflow-box {
+    width: 200px;
+    height: 100px;
+    border: 2px solid #333;
+    padding: 10px;
+    background-color: #ecf0f1;
+    /* Mặc định chưa có overflow: hidden */
+}
+
+/* Bài 2 & 3: Button chuẩn */
+.btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative; /* Để pseudo element bám theo */
+}
+/* -------------------------------- */
+
+/* Editor Area */
+.editor-header {
+    background-color: #333;
+    padding: 5px 10px;
+    font-size: 12px;
+    color: #aaa;
+    border-radius: 5px 5px 0 0;
+}
+
+.editor-area textarea {
+    width: 100%;
+    height: 120px;
+    background-color: #1e1e1e;
+    color: #a6e22e; /* Màu xanh code */
+    border: 1px solid #444;
+    padding: 15px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    box-sizing: border-box;
+    border-radius: 0 0 5px 5px;
+    resize: vertical;
+}
+
+.editor-area textarea:focus { outline: 1px solid #61dafb; }
+
+/* Buttons */
+.action-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.run-btn { background-color: #27ae60; color: white; }
+.run-btn:hover { background-color: #2ecc71; }
+
+.help-btn { background-color: #e74c3c; color: white; }
+.help-btn:hover { background-color: #c0392b; }
+
+.next-btn { background-color: #f39c12; color: white; animation: bounce 1s infinite; }
+
+.hidden { display: none !important; }
+
+#result-message {
+    margin-top: 15px;
+    font-weight: bold;
+    min-height: 24px;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
